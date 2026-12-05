@@ -11,9 +11,9 @@
 
 - 12/05/2026: **Talking Eliza threatens humanity -- a COLOSSUS easter
 egg, 47 years later.** Irwin Arnstein, brother of Talking Eliza's author
-Robert Arnstein, told me that Radio Shack's *Talking Eliza* (26-1908,
-1979) hides two lines from the film *Colossus: The Forbin Project*, put
-in at Irwin's suggestion. Type `COLOSSUS`, then `COLOSSUS!`, and the TRS
+Robert Arnstein, told me that Radio Shack's *Talking Eliza*
+(26-1908, 1979) hides two lines from the film *Colossus: The Forbin
+Project*, put in at Irwin's suggestion. Type `COLOSSUS`, then `COLOSSUS!`, and the TRS
 Voice Synthesizer says "This is the voice of Colossus" and "I bring you
 the peace of plenty or the peace of unburied dead". Typing exactly the
 same line twice gets "Please don't repeat yourself" instead. The new
@@ -58,42 +58,42 @@ Talker/80 stopped talking, and note what you are getting there. You
 might then simply have to adjust the busy waiting loops in the BASIC
 programs. In particular, something like
 
-```
-<nn> if inp(11)<>255 then goto <nn>
-```
+  ```
+  <nn> if inp(11)<>255 then goto <nn>
+  ```
 
-should then be changed into
+  should then be changed into
 
-```
-<nn> if inp(11)<>203 then goto <nn> 
-```
+  ```
+  <nn> if inp(11)<>203 then goto <nn> 
+  ```
 
-Or even better, use a variable:
+  Or even better, use a variable:
 
-```
-... rdy = 203 
-<nn> if inp(11)<>rdy then goto <nn> 
-```
+  ```
+  ... rdy = 203 
+  <nn> if inp(11)<>rdy then goto <nn> 
+  ```
 
-I have done this for the [Talker/80 demo programs on this disk image
-for the Model III.](trs80/m3-vcf-w-2025/)
+  I have done this for the [Talker/80 demo programs on this disk image
+  for the Model III.](trs80/m3-vcf-w-2025/)
 
-In addition, I have added a version of the **TRS-80 Voice Synthesizer
-Demonstration Program** `VOICDEMO/BAS` for Talker/80 so that it runs
-on the Model III:
+  In addition, I have added a version of the **TRS-80 Voice Synthesizer
+  Demonstration Program** `VOICDEMO/BAS` for Talker/80 so that it runs
+  on the Model III:
 
-![VOICDEMO for Model III](images/voicdemo.jpg)
+  ![VOICDEMO for Model III](images/voicdemo.jpg)
 
-The **original TRS Voice Synthesizer**, and hence the original
-`VOICDEMO/BAS`, only runs on the Model 1, as it gets its input from
-the video RAM via screen printing, and that is an IO-method that does
-not work on the Model III. However, Talker/80 for the Model III and 4
-*does* offer the TRS Voice Synthesizer Emulation Mode, just not using
-screen printing / video RAM snooping, but using ordinary IO-port
-output to port 11. I have hence modified the `VOICDEMO/BAS` to also
-output the required `out 11,<phoneme byte>` instructions, resulting in
-the same program experience as on the Model 1. The (modified) program
-can be found [on this disk.](trs80/m3-vcf-w-2025/)
+  The **original TRS Voice Synthesizer**, and hence the original
+  `VOICDEMO/BAS`, only runs on the Model 1, as it gets its input from
+  the video RAM via screen printing, and that is an IO-method that does
+  not work on the Model III. However, Talker/80 for the Model III and 4
+  *does* offer the TRS Voice Synthesizer Emulation Mode, just not using
+  screen printing / video RAM snooping, but using ordinary IO-port
+  output to port 11. I have hence modified the `VOICDEMO/BAS` to also
+  output the required `out 11,<phoneme byte>` instructions, resulting in
+  the same program experience as on the Model 1. The (modified) program
+  can be found [on this disk.](trs80/m3-vcf-w-2025/)
 
 ## Older News
 
@@ -133,9 +133,9 @@ can be found [on this disk.](trs80/m3-vcf-w-2025/)
 
   ![Trash Talke Live No.8](images/trashtalk-live.jpg)
 
-- 9/30/2020: Last minute \#SepTandy entry - Talker/80 Model III / Model 4 DIY kit assembly tutorial video: 
+- 9/30/2020: Last minute \#SepTandy entry - Talker/80 Model III / Model 4 DIY kit assembly tutorial video: [SepTandy Talker/80](https://youtu.be/yHVgSqcxh_4)
+
   ![SepTandy Talker/80](images/septandy2020.jpg)
-  [SepTandy Talker/80](https://youtu.be/yHVgSqcxh_4)
 
 - 9/17/2020: Beware of FAKE COUNTERFEIT GALs on eBay - just bought a bunch of GAL22V10Bs. They are counterfeits - the 22V10D in the picture is real, the 22V10Bs are fake. Even the Lattice logo looks fake. Both my programmers (a Genius G540 and a TL866CS) fails to verify after programming. 
 
