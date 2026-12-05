@@ -24,7 +24,8 @@ speak, and a disk version of the cassette-only program: bootable LDOS
 images for HxC/Gotek (HFE), JV3 and DMK, for a Model 1 with 32K. Here is
 the video: [In the Early 1980s, Radio Shack's Talking Computer
 Threatened Humanity -- And Nobody
-Noticed](https://www.youtube.com/watch?v=eE6RxCQcfxI)
+Noticed](https://www.youtube.com/watch?v=eE6RxCQcfxI). More on my
+[project page](https://www.michael-wessel.info/software.html#trs-80-talking-eliza-and-the-colossus-easter-egg).
 
   [![Talking Eliza COLOSSUS easter egg video](images/talking-eliza-colossus.jpg)](https://www.youtube.com/watch?v=eE6RxCQcfxI)
 
