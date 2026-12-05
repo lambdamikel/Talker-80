@@ -9,6 +9,25 @@
 
 ## Latest News
 
+- 12/05/2026: **Talking Eliza threatens humanity -- a COLOSSUS easter
+egg, 47 years later.** Irwin Arnstein, brother of Talking Eliza's author
+Robert Arnstein, told me that Radio Shack's *Talking Eliza* (26-1908,
+1979) hides two lines from the film *Colossus: The Forbin Project*, put
+in at Irwin's suggestion. Type `COLOSSUS`, then `COLOSSUS!`, and the TRS
+Voice Synthesizer says "This is the voice of Colossus" and "I bring you
+the peace of plenty or the peace of unburied dead". Typing exactly the
+same line twice gets "Please don't repeat yourself" instead. The new
+repository
+[trs-80-talking-eliza-disk](https://github.com/lambdamikel/trs-80-talking-eliza-disk)
+has the disassembly that confirms it, every reply Talking Eliza can
+speak, and a disk version of the cassette-only program: bootable LDOS
+images for HxC/Gotek (HFE), JV3 and DMK, for a Model 1 with 32K. Here is
+the video: [In the Early 1980s, Radio Shack's Talking Computer
+Threatened Humanity -- And Nobody
+Noticed](https://www.youtube.com/watch?v=eE6RxCQcfxI)
+
+  [![Talking Eliza COLOSSUS easter egg video](images/talking-eliza-colossus.jpg)](https://www.youtube.com/watch?v=eE6RxCQcfxI)
+
 - 11/12/2026: **An address decoder for the Model 1 Talker/80 with
 [X-MEM/80](https://github.com/lambdamikel/x-mem-80).** To be as authentic
 as the VS-100, the Model 1 decoder GAL answers ports 0-3, 8-11, 64-67 and
